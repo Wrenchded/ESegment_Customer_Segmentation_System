@@ -1,1 +1,1 @@
-# E-Segment Customer Segmentation System
+# ESegment - Customer Segmentation System
