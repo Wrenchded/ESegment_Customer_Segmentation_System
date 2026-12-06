@@ -6,7 +6,7 @@ An Unsupervised Machine Learning project that uses K-Means Clustering to segment
 
 This project applies K-Means Clustering to identify distinct customer segments based on selected customer attributes. The resulting clusters are analysed to discover behavioural patterns and derive actionable business insights.
 
-## 🎯 Objectives
+## Objectives
 
 - Segment customers using Unsupervised Machine Learning.
 - Identify meaningful customer groups based on income and spending patterns.
@@ -14,7 +14,7 @@ This project applies K-Means Clustering to identify distinct customer segments b
 - Visualise customer segments.
 - Translate clustering results into potential business strategies.
 
-## 🛠️ Technologies & Libraries
+## Technologies & Libraries
 
 - Python
 - Pandas
@@ -24,15 +24,15 @@ This project applies K-Means Clustering to identify distinct customer segments b
 - Scikit-learn
 - Jupyter Notebook
 
-## 🧠 Machine Learning Approach
+## Machine Learning Approach
 
-**Algorithm:** K-Means Clustering
+**Algorithm:** K-Means Clustering and Hierarchical Clustering (Agglomerative Clustering)
 
 The Elbow Method and Silhouette Score were used to evaluate the appropriate number of clusters.
 
 **Selected number of clusters:** 4
 
-## 📊 Customer Segments
+## Customer Segments
 
 The analysis identified four customer segments:
 
@@ -45,55 +45,7 @@ The analysis identified four customer segments:
 
 These segments were interpreted using cluster profiling and customer characteristics.
 
-## 💡 Business Insights
-
-The project demonstrates how customer segmentation can help businesses:
-
-- Identify high-spending customer groups.
-- Develop targeted marketing campaigns.
-- Improve customer engagement.
-- Design personalised offers.
-- Identify opportunities to improve sales and retention.
-
-## 📁 Project Structure
-
-```text
-E-Commerce-Customer-Segmentation/
-│
-├── Customer_Segmentation.ipynb
-├── README.md
-└── dataset.csv
-```
-
-## 🚀 How to Run
-
-1. Clone this repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-2. Navigate to the project directory:
-
-```bash
-cd E-Commerce-Customer-Segmentation
-```
-
-3. Install the required libraries:
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-```
-
-4. Launch Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-5. Open the notebook and execute the cells.
-
-## 📌 Key Learning Outcomes
+## Key Learning Outcomes
 
 - Understanding Unsupervised Machine Learning.
 - Implementing K-Means Clustering.
@@ -105,6 +57,3 @@ jupyter notebook
 ---
 
 **Project Type:** Minor Project 2 – Unsupervised Machine Learning
-
-**Focus:** Customer Segmentation | K-Means Clustering | Business Analytics
-
